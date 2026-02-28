@@ -1,5 +1,9 @@
 # Databricks-to-FalkorDB Loader
 
+> [!WARNING]
+> Further development of this tool is happening in the `DM-SQL-to-FalkorDB` repository:
+> https://github.com/FalkorDB/DM-SQL-to-FalkorDB
+
 A Rust CLI tool that loads and incrementally syncs tabular data from Databricks (via Databricks SQL) into a FalkorDB graph using a declarative JSON/YAML configuration.
 
 The design mirrors the Snowflake-to-FalkorDB loader: you describe how Databricks tables map to graph nodes and edges, and the tool handles batching, UNWIND+MERGE upserts, optional soft deletes, and incremental updates based on a watermark column.
